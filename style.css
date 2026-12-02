@@ -612,11 +612,4 @@ img {
 }
 
 
-.contacts-imagen img {
-    transition: 0.5s;
-}
-
-.contacts-imagen:hover img {
-    filter: sepia(100%);
-}
 
